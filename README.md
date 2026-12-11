@@ -109,8 +109,8 @@ Real LLMs are non-deterministic, so a demo that relies on one is flaky in both d
 
 ## Related
 
-- [auditing-ai-generated-code](https://github.com/samtud05/auditing-ai-generated-code): AppSec audit of an AI-generated FastAPI app
-- [fastapi-authz-probe](https://github.com/samtud05/fastapi-authz-probe): BOLA/IDOR probe for OpenAPI-described APIs
-- [semgrep-fastapi-nextjs](https://github.com/samtud05/semgrep-fastapi-nextjs): custom Semgrep rules for FastAPI + Next.js
+- [auditing-ai-generated-code](https://github.com/s4miksha/auditing-ai-generated-code): AppSec audit of an AI-generated FastAPI app
+- [fastapi-authz-probe](https://github.com/s4miksha/fastapi-authz-probe): BOLA/IDOR probe for OpenAPI-described APIs
+- [semgrep-fastapi-nextjs](https://github.com/s4miksha/semgrep-fastapi-nextjs): custom Semgrep rules for FastAPI + Next.js
 
 MIT License.
